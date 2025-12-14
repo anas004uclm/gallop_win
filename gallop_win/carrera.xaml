@@ -1,0 +1,30 @@
+﻿<Window x:Class="gallop_win.carrera"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Carrera"
+        Width="1920" Height="1080"
+        WindowStartupLocation="CenterScreen"
+        WindowState="Maximized"
+        Background="Black">
+
+    <!-- 🎯 Canvas principal: donde se dibujan los caballos -->
+    <Canvas x:Name="carreraCanvas">
+
+        <!-- 🏞️ Fondo pixelado -->
+        <Canvas.Background>
+            <ImageBrush ImageSource="pack://application:,,,/images/carrera_background.png"  Stretch="Fill"/>
+        </Canvas.Background>
+
+        <!-- 🐎 Caballos (alineados y con tamaño uniforme) -->
+        <Image x:Name="caballo1" Tag="1" Source="/caballos/caballo1_juego.png" Width="280" Height="180" Canvas.Left="80" Canvas.Top="80"/>
+        <Image x:Name="caballo2" Tag="2" Source="/caballos/caballo2_juego.png" Width="280" Height="180" Canvas.Left="80" Canvas.Top="210"/>
+        <Image x:Name="caballo3" Tag="3" Source="/caballos/caballo3_juego.png" Width="280" Height="180" Canvas.Left="80" Canvas.Top="340"/>
+        <Image x:Name="caballo4" Tag="4" Source="/caballos/caballo4_juego.png" Width="280" Height="180" Canvas.Left="80" Canvas.Top="470"/>
+        <Image x:Name="caballo5" Tag="5" Source="/caballos/caballo5_juego.png" Width="280" Height="180" Canvas.Left="80" Canvas.Top="600"/>
+        <Image x:Name="caballo6" Tag="6" Source="/caballos/caballo6_juego.png" Width="280" Height="180" Canvas.Left="80" Canvas.Top="730"/>
+        <Image x:Name="caballo7" Tag="7" Source="/caballos/caballo7_juego.png" Width="280" Height="180" Canvas.Left="80" Canvas.Top="860"/>
+
+        <!-- 🏁 Meta visual -->
+        <Rectangle x:Name="meta" Width="10" Height="880" Fill="White" Opacity="0.7" Canvas.Left="1750" Canvas.Top="70"/>
+    </Canvas>
+</Window>

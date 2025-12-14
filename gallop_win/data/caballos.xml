@@ -1,0 +1,75 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Caballos>
+
+	<Caballo>
+		<Id>1</Id>
+		<Nombre>Relámpago Azul</Nombre>
+		<Peso>510</Peso>
+		<Descripcion>Con un arranque explosivo y reflejos felinos, Relámpago Azul se lanza al frente como un destello. Su velocidad inicial rompe el silencio de la pista, marcando un ritmo que muy pocos pueden seguir.</Descripcion>
+		<Victorias>8</Victorias>
+		<ImagenExposicion>caballos/caballo1.png</ImagenExposicion>
+		<ImagenCarrera>caballos/caballo1_juego.png</ImagenCarrera>
+	</Caballo>
+
+	<Caballo>
+		<Id>2</Id>
+		<Nombre>Gris Centella</Nombre>
+		<Peso>495</Peso>
+		<Descripcion>De mirada fría y paso calculado, Gris Centella mide cada metro antes de liberar su velocidad devastadora. Su galope final es una descarga de potencia que corta el aire como una navaja.</Descripcion>
+		<Victorias>6</Victorias>
+		<ImagenExposicion>caballos/caballo2.png</ImagenExposicion>
+		<ImagenCarrera>caballos/caballo2_juego.png</ImagenCarrera>
+	</Caballo>
+
+	<Caballo>
+		<Id>3</Id>
+		<Nombre>Sombra Dorada</Nombre>
+		<Peso>525</Peso>
+		<Descripcion>Majestuoso y dominante, Sombra Dorada galopa con precisión militar. Su melena dorada brilla con cada zancada, mientras su fuerza constante impone respeto entre todos los competidores.</Descripcion>
+		<Victorias>10</Victorias>
+		<ImagenExposicion>caballos/caballo3.png</ImagenExposicion>
+		<ImagenCarrera>caballos/caballo3_juego.png</ImagenCarrera>
+	</Caballo>
+
+	<Caballo>
+		<Id>4</Id>
+		<Nombre>Nieve de Fuego</Nombre>
+		<Peso>500</Peso>
+		<Descripcion>De pelaje blanco y espíritu indomable, Nieve de Fuego arde en cada carrera. Su energía es pura determinación, una combinación de elegancia y furia que deja tras de sí un eco de poder.</Descripcion>
+		<Victorias>7</Victorias>
+		<ImagenExposicion>caballos/caballo4.png</ImagenExposicion>
+		<ImagenCarrera>caballos/caballo4_juego.png</ImagenCarrera>
+	</Caballo>
+
+	<Caballo>
+		<Id>5</Id>
+		<Nombre>Tempestad</Nombre>
+		<Peso>540</Peso>
+		<Descripcion>Un coloso de fuerza bruta y carácter salvaje. Cada paso de Tempestad retumba como un trueno, y su resistencia lo mantiene firme incluso cuando la pista se vuelve implacable.</Descripcion>
+		<Victorias>9</Victorias>
+		<ImagenExposicion>caballos/caballo5.png</ImagenExposicion>
+		<ImagenCarrera>caballos/caballo5_juego.png</ImagenCarrera>
+	</Caballo>
+
+	<Caballo>
+		<Id>6</Id>
+		<Nombre>Trueno Dorado</Nombre>
+		<Peso>505</Peso>
+		<Descripcion>Ligero, ágil y despiadadamente rápido. Trueno Dorado acelera con una furia silenciosa, brillando bajo el sol como una chispa viva. Su energía parece inagotable cuando entra en ritmo.</Descripcion>
+		<Victorias>5</Victorias>
+		<ImagenExposicion>caballos/caballo6.png</ImagenExposicion>
+		<ImagenCarrera>caballos/caballo6_juego.png</ImagenCarrera>
+	</Caballo>
+
+	<Caballo>
+		<Id>7</Id>
+		<Nombre>Verde Esmeralda</Nombre>
+		<Peso>520</Peso>
+		<Descripcion>De reflejos eléctricos y un galope firme, Verde Esmeralda corre con una mezcla de precisión y furia contenida. Su pelaje resplandece como un relámpago en medio del polvo del atardecer.</Descripcion>
+		<Victorias>4</Victorias>
+		<ImagenExposicion>caballos/caballo7.png</ImagenExposicion>
+		<ImagenCarrera>caballos/caballo7_juego.png</ImagenCarrera>
+	</Caballo>
+
+</Caballos>
+

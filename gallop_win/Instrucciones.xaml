@@ -1,0 +1,102 @@
+﻿<Window x:Class="gallop_win.Instrucciones"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        mc:Ignorable="d"
+        Title="Instrucciones"
+        Height="450"
+        Width="800"
+        MinHeight="450"
+        MinWidth="800"
+        WindowStartupLocation="CenterScreen">
+
+    <Window.Resources>
+        <!-- Sombra estilo cartas de Eleccion -->
+        <DropShadowEffect x:Key="CardShadowEffect"
+                          Color="#55000000"
+                          BlurRadius="10"
+                          ShadowDepth="4"
+                          Opacity="0.7"/>
+    </Window.Resources>
+
+    <Grid>
+        <!-- 🌄 Mismo fondo que Eleccion -->
+        <Grid.Background>
+            <ImageBrush ImageSource="/images/background_eleccion.png"
+                        Stretch="UniformToFill" />
+        </Grid.Background>
+
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <!-- 🔹 Título -->
+        <Viewbox Grid.Row="0"
+                 Margin="0,10,0,0"
+                 HorizontalAlignment="Center"
+                 VerticalAlignment="Top"
+                 Stretch="Uniform">
+            <Border Background="Transparent"
+                    Padding="0"
+                    SnapsToDevicePixels="True">
+                <TextBlock x:Name="TituloText"
+                           Text="INSTRUCCIONES"
+                           FontFamily="Segoe UI Black"
+                           FontSize="44"
+                           FontWeight="Bold"
+                           Foreground="#FFD700"
+                           TextAlignment="Center"
+                           HorizontalAlignment="Center"
+                           VerticalAlignment="Top">
+                    <TextBlock.Effect>
+                        <DropShadowEffect Color="#000000"
+                                          BlurRadius="6"
+                                          ShadowDepth="3"/>
+                    </TextBlock.Effect>
+                </TextBlock>
+            </Border>
+        </Viewbox>
+
+        <!-- 📜 Contenido -->
+        <Border Grid.Row="1"
+                Margin="40,20,40,20"
+                Background="#F2E0A9"
+                BorderBrush="#D4AF37"
+                BorderThickness="2"
+                CornerRadius="15"
+                Effect="{StaticResource CardShadowEffect}">
+            <ScrollViewer Margin="15">
+                <TextBlock x:Name="ContenidoText"
+                           TextWrapping="Wrap"
+                           FontSize="16"
+                           Foreground="#3B2E02"
+                           LineHeight="24"/>
+            </ScrollViewer>
+        </Border>
+
+        <!-- 🔙 Botón cerrar -->
+        <Button Grid.Row="2"
+                Content="Cerrar"
+                Width="120"
+                Height="32"
+                Margin="0,0,0,15"
+                HorizontalAlignment="Center"
+                FontWeight="Bold"
+                Background="#C0A060"
+                Foreground="Black"
+                BorderBrush="#8B7500"
+                BorderThickness="1"
+                Cursor="Hand"
+                Click="Cerrar_Click">
+            <Button.Effect>
+                <DropShadowEffect Color="#000000"
+                                  BlurRadius="4"
+                                  ShadowDepth="2"/>
+            </Button.Effect>
+        </Button>
+    </Grid>
+</Window>
+

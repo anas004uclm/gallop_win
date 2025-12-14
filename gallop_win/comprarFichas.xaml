@@ -1,0 +1,248 @@
+﻿<Window x:Class="gallop_win.comprarFichas"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        mc:Ignorable="d"
+        Title="Comprar fichas"
+        Height="450"
+        Width="800"
+        MinHeight="450"
+        MinWidth="800"
+        WindowStartupLocation="CenterScreen">
+
+    <!-- 🎨 Recursos de estilo (copiados del estilo de Eleccion) -->
+    <Window.Resources>
+        <!-- Sombra para las tarjetas -->
+        <DropShadowEffect x:Key="CardShadowEffect"
+                          Color="#55000000"
+                          BlurRadius="10"
+                          ShadowDepth="4"
+                          Opacity="0.7"/>
+    </Window.Resources>
+
+    <Grid>
+        <!-- 🌄 Fondo igual que en Eleccion -->
+        <Grid.Background>
+            <!-- Ajusta la ruta si en Eleccion usas otro archivo -->
+            <ImageBrush ImageSource="/images/background_eleccion.png"
+                        Stretch="UniformToFill" />
+        </Grid.Background>
+
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <!-- 🔹 Título superior -->
+        <Viewbox Grid.Row="0"
+                 Margin="0,10,0,0"
+                 HorizontalAlignment="Center"
+                 VerticalAlignment="Top"
+                 Stretch="Uniform">
+            <Border Background="Transparent"
+                    Padding="0"
+                    SnapsToDevicePixels="True">
+                <TextBlock Text="COMPRAR FICHAS"
+                           FontFamily="Segoe UI Black"
+                           FontSize="44"
+                           FontWeight="Bold"
+                           Foreground="#FFD700"
+                           TextAlignment="Center"
+                           HorizontalAlignment="Center"
+                           VerticalAlignment="Top">
+                    <TextBlock.Effect>
+                        <DropShadowEffect Color="#000000"
+                                          BlurRadius="6"
+                                          ShadowDepth="3"/>
+                    </TextBlock.Effect>
+                </TextBlock>
+            </Border>
+        </Viewbox>
+
+        <!-- 💰 Contenido central: 3 packs -->
+        <StackPanel Grid.Row="1"
+                    Orientation="Vertical"
+                    HorizontalAlignment="Center"
+                    VerticalAlignment="Center"
+                    Margin="20,10,20,20">
+
+            <!-- Texto introductorio -->
+            <TextBlock Text="Elige un paquete de fichas"
+                       FontSize="18"
+                       FontWeight="Bold"
+                       Foreground="#F5F5DC"
+                       HorizontalAlignment="Center"
+                       Margin="0,0,0,15"/>
+
+            <!-- Tarjetas de packs -->
+            <StackPanel Orientation="Horizontal"
+                        HorizontalAlignment="Center"
+                        VerticalAlignment="Center"
+                        Margin="0,0,0,0">
+
+                <!-- 🥉 Pack 1 -->
+                <Border Width="200"
+                        Margin="10,0"
+                        Padding="10"
+                        Background="#F2E0A9"
+                        BorderBrush="#D4AF37"
+                        BorderThickness="2"
+                        CornerRadius="15"
+                        Effect="{StaticResource CardShadowEffect}">
+                    <StackPanel VerticalAlignment="Center">
+                        <TextBlock Text="Pack Bronce"
+                                   FontSize="18"
+                                   FontWeight="Bold"
+                                   Foreground="#4B2E05"
+                                   HorizontalAlignment="Center"/>
+                        <TextBlock Text="500 fichas"
+                                   FontSize="14"
+                                   Foreground="#3B2E02"
+                                   Margin="0,5,0,0"
+                                   HorizontalAlignment="Center"/>
+                        <TextBlock Text="Precio: 3,99 €"
+                                   FontSize="14"
+                                   FontWeight="Bold"
+                                   Foreground="#7B5E20"
+                                   Margin="0,10,0,10"
+                                   HorizontalAlignment="Center"/>
+                        <Button Content="Comprar"
+                                Width="100"
+                                Height="30"
+                                HorizontalAlignment="Center"
+                                FontWeight="Bold"
+                                Background="#FFD700"
+                                Foreground="Black"
+                                BorderBrush="#8B7500"
+                                BorderThickness="1"
+                                Cursor="Hand"
+                                Click="ComprarPackBronce_Click">
+                            <Button.Effect>
+                                <DropShadowEffect Color="#000000"
+                                                  BlurRadius="4"
+                                                  ShadowDepth="2"/>
+                            </Button.Effect>
+                        </Button>
+                    </StackPanel>
+                </Border>
+
+                <!-- 🥈 Pack 2 -->
+                <Border Width="200"
+                        Margin="10,0"
+                        Padding="10"
+                        Background="#F2E0A9"
+                        BorderBrush="#D4AF37"
+                        BorderThickness="2"
+                        CornerRadius="15"
+                        Effect="{StaticResource CardShadowEffect}">
+                    <StackPanel VerticalAlignment="Center">
+                        <TextBlock Text="Pack Plata"
+                                   FontSize="18"
+                                   FontWeight="Bold"
+                                   Foreground="#4B2E05"
+                                   HorizontalAlignment="Center"/>
+                        <TextBlock Text="1.200 fichas"
+                                   FontSize="14"
+                                   Foreground="#3B2E02"
+                                   Margin="0,5,0,0"
+                                   HorizontalAlignment="Center"/>
+                        <TextBlock Text="Precio: 7,99 €"
+                                   FontSize="14"
+                                   FontWeight="Bold"
+                                   Foreground="#7B5E20"
+                                   Margin="0,10,0,10"
+                                   HorizontalAlignment="Center"/>
+                        <Button Content="Comprar"
+                                Width="100"
+                                Height="30"
+                                HorizontalAlignment="Center"
+                                FontWeight="Bold"
+                                Background="#FFD700"
+                                Foreground="Black"
+                                BorderBrush="#8B7500"
+                                BorderThickness="1"
+                                Cursor="Hand"
+                                Click="ComprarPackPlata_Click">
+                            <Button.Effect>
+                                <DropShadowEffect Color="#000000"
+                                                  BlurRadius="4"
+                                                  ShadowDepth="2"/>
+                            </Button.Effect>
+                        </Button>
+                    </StackPanel>
+                </Border>
+
+                <!-- 🥇 Pack 3 -->
+                <Border Width="200"
+                        Margin="10,0"
+                        Padding="10"
+                        Background="#F2E0A9"
+                        BorderBrush="#D4AF37"
+                        BorderThickness="2"
+                        CornerRadius="15"
+                        Effect="{StaticResource CardShadowEffect}">
+                    <StackPanel VerticalAlignment="Center">
+                        <TextBlock Text="Pack Oro"
+                                   FontSize="18"
+                                   FontWeight="Bold"
+                                   Foreground="#4B2E05"
+                                   HorizontalAlignment="Center"/>
+                        <TextBlock Text="3.000 fichas"
+                                   FontSize="14"
+                                   Foreground="#3B2E02"
+                                   Margin="0,5,0,0"
+                                   HorizontalAlignment="Center"/>
+                        <TextBlock Text="Precio: 14,99 €"
+                                   FontSize="14"
+                                   FontWeight="Bold"
+                                   Foreground="#7B5E20"
+                                   Margin="0,10,0,10"
+                                   HorizontalAlignment="Center"/>
+                        <Button Content="Comprar"
+                                Width="100"
+                                Height="30"
+                                HorizontalAlignment="Center"
+                                FontWeight="Bold"
+                                Background="#FFD700"
+                                Foreground="Black"
+                                BorderBrush="#8B7500"
+                                BorderThickness="1"
+                                Cursor="Hand"
+                                Click="ComprarPackOro_Click">
+                            <Button.Effect>
+                                <DropShadowEffect Color="#000000"
+                                                  BlurRadius="4"
+                                                  ShadowDepth="2"/>
+                            </Button.Effect>
+                        </Button>
+                    </StackPanel>
+                </Border>
+
+            </StackPanel>
+
+            <!-- Botón volver (opcional) -->
+            <Button Content="Volver"
+                    Width="120"
+                    Height="32"
+                    Margin="0,20,0,0"
+                    HorizontalAlignment="Center"
+                    FontWeight="Bold"
+                    Background="#C0A060"
+                    Foreground="Black"
+                    BorderBrush="#8B7500"
+                    BorderThickness="1"
+                    Cursor="Hand"
+                    Click="Volver_Click">
+                <Button.Effect>
+                    <DropShadowEffect Color="#000000"
+                                      BlurRadius="4"
+                                      ShadowDepth="2"/>
+                </Button.Effect>
+            </Button>
+
+        </StackPanel>
+
+    </Grid>
+</Window>
+
